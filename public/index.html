@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SimasFin Chatbot — Embed Test</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, sans-serif; background: #f8fafc; color: #1e293b; }
+    .header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 16px 32px; }
+    .header h1 { font-size: 18px; }
+    .hero { max-width: 700px; margin: 80px auto; padding: 0 24px; text-align: center; }
+    .hero h2 { font-size: 32px; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 16px; color: #64748b; line-height: 1.7; margin-bottom: 28px; }
+    .badge { display: inline-flex; align-items: center; gap: 6px; background: #ecfdf5; color: #059669; padding: 6px 14px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 20px; }
+    .code { background: #0f172a; color: #e2e8f0; border-radius: 12px; padding: 24px; text-align: left; font-family: monospace; font-size: 13px; line-height: 1.8; overflow-x: auto; margin-bottom: 24px; }
+    .g { color: #86efac; } .y { color: #fbbf24; } .c { color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="header"><h1>🚗 SimasFin Chatbot — Test Page</h1></div>
+  <div class="hero">
+    <div class="badge">
+      <span style="width:7px;height:7px;border-radius:50%;background:#10b981"></span>
+      Chatbot aktif — klik tombol hijau ↘️
+    </div>
+    <h2>Chatbot Gratis<br>Groq + Llama 3</h2>
+    <p>AI chatbot gratis & super cepat. Embed ke website manapun dengan 1 baris kode.</p>
+    <div class="code">
+      <span class="c">&lt;!-- Tempel sebelum &lt;/body&gt; --&gt;</span><br>
+      <span>&lt;script</span><br>
+      <span>  src=<span class="g">"https://YOUR-SITE.netlify.app/chatbot.js"</span></span><br>
+      <span>  data-company=<span class="y">"Nama Dealer Anda"</span></span><br>
+      <span>  data-color=<span class="y">"#10b981"</span></span><br>
+      <span>&gt;&lt;/script&gt;</span>
+    </div>
+    <p style="font-size:13px;color:#94a3b8">Powered by Groq (Llama 3.3 70B) · Response &lt; 1 detik · 100% gratis</p>
+  </div>
+
+  <!-- CHATBOT EMBED (self-referencing) -->
+  <script src="/chatbot.js" data-company="SimasFin Demo" data-color="#10b981"></script>
+</body>
+</html>
